@@ -1,4 +1,4 @@
-# _numSCAL_: An Open Source Numerical Simulator for Special Core Analysis Laboratory
+# _numSCAL_: An Open Source Numerical Special Core Analysis Laboratory
 
 ## Introduction
 
