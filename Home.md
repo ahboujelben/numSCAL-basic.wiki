@@ -46,14 +46,14 @@ Other modules that are supported by numSCAL but not enabled in the basic version
 
 ## Graphical Engine
 
-An OpenGL graphical engine has been implemented into _numSCAL_ to provide real-time high quality visualisation of the running simulations. The engine uses advanced shading techniques (geometry shaders, sphere imposters, cylinder impostors) to minimise the CPU-GPU interaction and provide a smooth and real-time visualisation of large networks. 
+An OpenGL graphical engine has been implemented into _numSCAL_ to provide real-time high quality visualisation of the running simulations. The engine uses advanced shading techniques (geometry shaders, sphere imposters, cylinder impostors) to minimise CPU-GPU interaction and provide a smooth and real-time visualisation of large networks. 
 
 ![Core Scale Network](https://image.ibb.co/hGJc3R/drainage.png)
 
 Several options are available to display the underlying network:
 
-* Visualisation of separate phases.
-* Visualisation of only oil-wet or water-wet elements.
-* Changing phase colors.
-* Slicing the underlying network to uncover obstructed elements.
-* Real-time generation of capillary pressure, saturation and relative permeability data.
+* Visualisation of separate phases
+* Visualisation of only oil-wet or water-wet elements
+* Changing phase colors
+* Slicing the underlying network to uncover obstructed elements
+* Real-time generation of capillary pressure, saturation and relative permeability data
